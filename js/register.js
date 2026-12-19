@@ -134,9 +134,9 @@ if (slideImg) {
         },
         {
             src: "images/coach-working-people.jpg",
-            alt: "Jordan doing mobility stretches",
-            title: "Story 3: Jordan's Mobility Comeback",
-            caption: ""
+            alt: "Jordan, Clara, Sarah doing mobility stretches",
+            title: "Story 3: Jordan",
+            caption: "Jordan, Clara, Sarah doing mobility stretches."
         }
       
     ];
