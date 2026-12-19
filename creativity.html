@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Work With Us | Member Stories</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="brand">
+                <img src="images/dumbbells.jpg" alt="WorkWithUs. Gym Logo">
+                <div>
+                    <h1>Work With Us</h1>
+                    <p class="tagline">Training with intention. Built for real life. You can be great.</p>
+                </div>
+            </div>
+            <nav aria-label="Main Navigation">
+                <a href="index.html">About Us</a>
+                <a href="register.html">Register</a>
+                <a href="creativity.html" class="active">Creativity</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="dark-section">
+            <div class="container">
+                <h2>Member <span class="italic">stories.</span></h2>
+                <p>
+                    This interactive gallery highlights five real training milestones from our WorkWithUs. community.
+                    Use the <strong>Previous</strong> and <strong>Next</strong> buttons to look through stories,
+                    click any numbered button below to jump straight to a slide, or click <strong>Pause</strong>
+                    to stop the automatic rotation.
+                </p>
+            </div>
+        </section>
+
+        <!-- Interactive JavaScript Slideshow -->
+        <section>
+            <div class="container">
+                <div class="slideshow-card">
+                    <img id="slideImg" src="images/story1.jpg" alt="Member story photo">
+                    <h3 id="slideTitle" style="color: #d4ff2a;">Story 1: Alex's Strength Milestone</h3>
+                    <p id="slideCaption">Caption loads here.</p>
+                </div>
+
+                <div class="controls">
+                    <button type="button" id="prevBtn" class="btn">&larr; Previous</button>
+                    <strong id="slideCounter">Slide 1 of 3</strong>
+                    <div>
+                        <button type="button" id="playBtn" class="btn">Pause</button>
+                        <button type="button" id="nextBtn" class="btn">Next &rarr;</button>
+                    </div>
+                </div>
+
+                <h3>Jump to a Story</h3>
+                <div class="thumb-row">
+                    <button type="button" class="thumb-btn active" data-index="0">01. Alex</button>
+                    <button type="button" class="thumb-btn" data-index="1">02. John</button>
+                    <button type="button" class="thumb-btn" data-index="2">03. Sarah and Clara</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Supporting Content -->
+        <section style="padding-top: 0;">
+            <div class="container card">
+                <h3>How Members Train</h3>
+                <p style="margin-bottom: 16px;">
+                    Every class focuses on steady progression, clear coaching cues, and small groups of 12 people or fewer so nobody gets lost in the crowd.
+                </p>
+                <a href="register.html" class="btn">Start Your Own Story</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 WorkWithUs. Training Studio &middot; 29 Lexington Ave, Brooklyn, NY</p>
+            <div class="credits">
+                <strong>Image Credits (About Us):</strong>
+                Logo created using favicon generator; hero and coach photos sourced from Pixalbay].
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

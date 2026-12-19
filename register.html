@@ -1,0 +1,197 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Work With Us | Membership Registration</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="brand">
+                <img src="images/dumbbells.jpg" alt="WorkWithUs. Gym Logo">
+                <div>
+                    <h1>Work with Us</h1>
+                    <p class="tagline">Training with intention. Built for real life. You can be great.</p>
+                </div>
+            </div>
+            <nav aria-label="Main Navigation">
+                <a href="index.html">About Us</a>
+                <a href="register.html" class="active">Register</a>
+                <a href="creativity.html">Creativity</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="dark-section">
+            <div class="container">
+                <h2>Join the <span class="italic">gym.</span></h2>
+                <p>Review our membership plans below and complete the registration form to reserve your spot. All fields are required.</p>
+            </div>
+        </section>
+
+        <!-- Relevant Gym Image + Membership Plans & Policies Table -->
+        <section>
+            <div class="container">
+                <img src="images/coach-stretching-with-people.jpg" alt="Members training together at WorkWithUs." style="width: 100%; height: 500px; object-fit: cover; margin-bottom: 24px; border-bottom: 3px solid #d4ff2a;">
+
+                <h2>Membership Plans &amp; <span class="italic">policies.</span></h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Plan</th>
+                            <th>Monthly Price</th>
+                            <th>What's Included</th>
+                            <th>Cancellation Policy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Drop In</td>
+                            <td>$32 / session</td>
+                            <td>Any single group class, all equipment included</td>
+                            <td>Cancel up to 12 hours before class</td>
+                        </tr>
+                        <tr>
+                            <td>Commit</td>
+                            <td>$189 / month</td>
+                            <td>8 sessions per month, monthly movement check-in</td>
+                            <td>Cancel or pause with 7 days' notice</td>
+                        </tr>
+                        <tr>
+                            <td>Unlimited</td>
+                            <td>$249 / month</td>
+                            <td>Unlimited classes, priority booking, quarterly goal review</td>
+                            <td>Cancel or pause with 7 days' notice</td>
+                        </tr>
+                        <tr>
+                            <td>Student</td>
+                            <td>$119 / month</td>
+                            <td>8 sessions per month + open gym access (valid student ID)</td>
+                            <td>Cancel or pause with 7 days' notice</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Registration Form Section -->
+        <section style="padding-top: 0;">
+            <div class="container">
+                <h2>Registration <span class="italic">form.</span></h2>
+
+                <!-- Error Summary Box populated by script.js -->
+                <div id="errorSummary" class="error-box hidden">
+                    <strong>Please fix the following before submitting:</strong>
+                    <ul id="errorList"></ul>
+                </div>
+
+                <!--
+                  Form Structure Comment:
+                  This form is split into two fieldsets: "Personal Information" for basic contact
+                  details (name, email, phone, age) and "Membership Details" for plan choice,
+                  start date, preferred workout time, fitness goals, and terms agreement.
+                  The novalidate attribute lets our custom JavaScript in script.js run all checks.
+                -->
+                <form id="regForm" novalidate>
+                    <fieldset>
+                        <legend>Personal Information</legend>
+
+                        <div class="form-row">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Jordan Lee" required>
+                            <span class="error-msg" id="nameError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="jordan@example.com" required>
+                            <span class="error-msg" id="emailError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="phone">Phone Number * (Format: 555-123-4567 or (555) 123-4567)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="555-123-4567" required>
+                            <span class="error-msg" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="age">Age * (Must be between 16 and 99)</label>
+                            <input type="number" id="age" name="age" min="16" max="99" placeholder="22" required>
+                            <span class="error-msg" id="ageError"></span>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Membership Details</legend>
+
+                        <div class="form-row">
+                            <label for="membershipType">Membership Type *</label>
+                            <select id="membershipType" name="membershipType" required>
+                                <option value="">-- Choose a membership plan --</option>
+                                <option value="Drop In">Drop In ($32/session)</option>
+                                <option value="Commit">Commit ($189/month)</option>
+                                <option value="Unlimited">Unlimited ($249/month)</option>
+                                <option value="Student">Student ($119/month)</option>
+                            </select>
+                            <span class="error-msg" id="planError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="startDate">Preferred Start Date *</label>
+                            <input type="date" id="startDate" name="startDate" required>
+                            <span class="error-msg" id="dateError"></span>
+                        </div>
+
+                        <div class="form-row inline-options">
+                            <label>Preferred Workout Time *</label>
+                            <label><input type="radio" name="workoutTime" value="Morning" required> Morning</label>
+                            <label><input type="radio" name="workoutTime" value="Afternoon"> Afternoon</label>
+                            <label><input type="radio" name="workoutTime" value="Evening"> Evening</label>
+                            <span class="error-msg" id="timeError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="goals">Fitness Goals * (At least 10 characters)</label>
+                            <textarea id="goals" name="goals" rows="4" placeholder="Tell us what you want to work toward..." required></textarea>
+                            <span class="error-msg" id="goalsError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label style="font-weight: normal;">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                I agree to the WorkWithUs. studio Terms &amp; Conditions *
+                            </label>
+                            <span class="error-msg" id="termsError"></span>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn">Join Now</button>
+                </form>
+
+                <!-- Success Message shown after valid submit -->
+                <div id="successBox" class="success-box hidden">
+                    <h3 style="color: #d4ff2a;">Registration Complete</h3>
+                    <p id="successMessage"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 WorkWithUs. Training Studio &middot; 29 Lexington Ave, Brooklyn, NY</p>
+            <div class="credits">
+                <strong>Image Credits (About Us):</strong>
+                Logo created using favicon generator; hero and coach photos sourced from Pixalbay].
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/register.js"></script>
+</body>
+</html>
