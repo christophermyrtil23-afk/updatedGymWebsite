@@ -1,0 +1,363 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f3ee;
+    color: #11120e;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #11120e;
+    color: #ffffff;
+    border-bottom: 3px solid #d4ff2a;
+    padding: 16px 0;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+    .brand img {
+        width: 44px;
+        height: 44px;
+        object-fit: cover;
+        border: 1px solid #d4ff2a;
+    }
+
+    .brand h1 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+.tagline {
+    font-size: 12px;
+    color: #b5b7ae;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-bottom: 4px;
+}
+
+    nav a:hover,
+    nav a.active {
+        color: #d4ff2a;
+        border-bottom: 2px solid #d4ff2a;
+    }
+
+/* Sections & Headings */
+section {
+    padding: 40px 0;
+}
+
+.dark-section {
+    background-color: #11120e;
+    color: #ffffff;
+}
+
+h2 {
+    font-size: 28px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.italic {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: normal;
+    text-transform: lowercase;
+}
+
+/* Hero Figure */
+.hero figure {
+    background-color: #181914;
+    border: 1px solid #2b2d25;
+}
+
+.hero img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero figcaption {
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #d4ff2a;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 22px;
+    margin-bottom: 16px;
+}
+
+dl dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dl dd {
+    margin-left: 18px;
+    color: #44463f;
+}
+
+/* Staff Grid & Cards */
+.staff-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d5d3cb;
+    padding: 20px;
+}
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        margin-bottom: 12px;
+        border-bottom: 3px solid #d4ff2a;
+    }
+
+/* Testimonial Aside */
+aside.testimonial {
+    background-color: #d4ff2a;
+    color: #11120e;
+    padding: 28px;
+    margin: 20px 0;
+    border-left: 6px solid #11120e;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-top: 12px;
+}
+
+th, td {
+    border: 1px solid #d5d3cb;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #11120e;
+    color: #d4ff2a;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+/* Visit Us & Map */
+address {
+    font-style: normal;
+    margin-bottom: 16px;
+}
+
+.map-frame {
+    width: 100%;
+    height: 260px;
+    border: 1px solid #d5d3cb;
+    margin-bottom: 16px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #d4ff2a;
+    color: #11120e;
+    border: 1px solid #11120e;
+    padding: 10px 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+    .btn:hover {
+        background-color: #11120e;
+        color: #d4ff2a;
+    }
+
+/* Form Styles (register.html) */
+fieldset {
+    border: 1px solid #c5c3ba;
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 0 8px;
+}
+
+.form-row {
+    margin-bottom: 16px;
+}
+
+    .form-row label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 4px;
+    }
+
+    .form-row input[type="text"],
+    .form-row input[type="email"],
+    .form-row input[type="tel"],
+    .form-row input[type="number"],
+    .form-row input[type="date"],
+    .form-row select,
+    .form-row textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #b8b6ae;
+        background-color: #f9f9f6;
+        font-size: 15px;
+    }
+
+.inline-options label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 16px;
+}
+
+.error-msg {
+    color: #c62828;
+    font-size: 13px;
+    display: block;
+    margin-top: 4px;
+}
+
+.error-box {
+    background-color: #fdecea;
+    border: 1px solid #c62828;
+    color: #c62828;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.success-box {
+    background-color: #11120e;
+    color: #ffffff;
+    border: 2px solid #d4ff2a;
+    padding: 24px;
+    margin-top: 20px;
+}
+
+/* Slideshow (creativity.html) */
+.slideshow-card {
+    background-color: #11120e;
+    color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+    .slideshow-card img {
+        width: 100%;
+        height: 360px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 14px;
+    }
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 14px 0;
+    gap: 10px;
+}
+
+.thumb-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.thumb-btn {
+    flex: 1;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #11120e;
+    border: 1px solid #11120e;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+    .thumb-btn.active {
+        background-color: #d4ff2a;
+    }
+
+/* Footer & Image Credits */
+footer {
+    background-color: #11120e;
+    color: #b5b7ae;
+    padding: 32px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+    footer a {
+        color: #d4ff2a;
+    }
+
+.credits {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #2b2d25;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .staff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .thumb-row {
+        flex-direction: column;
+    }
+}
